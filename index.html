@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Bibi… tenho uma pergunta 😏</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    background: black;
+    overflow: hidden;
+}
+
+/* VÍDEO */
+.video-bg {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    background: black;
+}
+
+.video-bg video {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* OVERLAY LEVE */
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.35);
+    z-index: 1;
+}
+
+/* CONTEÚDO */
+.container {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* TEXTO SEM CAIXA */
+.box {
+    max-width: 420px;
+}
+
+/* TEXTO COM SOMBRA PRA NÃO SUMIR */
+h1, p {
+    text-shadow:
+        0 2px 6px rgba(0,0,0,0.9),
+        0 0 12px rgba(0,0,0,0.7);
+}
+
+h1 {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 18px;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+/* BOTÕES */
+button {
+    padding: 12px 28px;
+    font-size: 18px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+#sim {
+    background: #ff4d6d;
+    color: white;
+}
+
+#sim:hover {
+    background: #ff1f4a;
+    transform: scale(1.1);
+}
+
+#nao {
+    background: #555;
+    color: white;
+}
+
+#mensagemNao {
+    display: none;
+    margin-top: 15px;
+    font-size: 16px;
+    font-style: italic;
+    color: #ffb3c1;
+    text-shadow:
+        0 2px 6px rgba(0,0,0,0.9),
+        0 0 12px rgba(0,0,0,0.7);
+}
+</style>
+</head>
+
+<body>
+
+<div class="video-bg">
+    <video autoplay muted loop playsinline>
+        <source src="bibi.mp4" type="video/mp4">
+    </video>
+</div>
+
+<div class="overlay"></div>
+
+<div class="container">
+    <div class="box">
+        <h1>Bibi…</h1>
+
+        <p>
+            Eu tento te chamar de <strong>amiga</strong>…<br>
+            mas quando te vejo perfeita assim, OMG vc não tem noção do desejo que me sobe 😈<br><br>
+
+            Essa música diz tudo o que eu penso sobre a nossa amizade minha deusa <br><br>
+
+            O que você acha de me dar a chance e virar amada minha e realizar esse meu sonho que é ter voce você bb..
+        </p>
+
+        <button id="sim" onclick="respostaSim()">SIM 😏</button>
+        <button id="nao" onclick="respostaNao()">NÃO 🙄</button>
+
+        <p id="mensagemNao">
+            não tenta resistir… eu sei que vc quer rsrs 😏
+        </p>
+    </div>
+</div>
+
+<script>
+function respostaSim() {
+    alert("Então vem… 💋 agora escuta com atenção.");
+    window.location.href = "https://www.youtube.com/watch?v=4Qk6kzFJx4g";
+}
+
+function respostaNao() {
+    document.getElementById("mensagemNao").style.display = "block";
+}
+</script>
+
+</body>
+</html>
